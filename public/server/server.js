@@ -5,7 +5,10 @@ const path = require("path");
 const app = express();
 
 app.use(express.json());
-app.use(express.static(path.join(__dirname, "../public")));
+
+const publicPath = path.join(__dirname, "../public");
+
+app.use(express.static(publicPath));
 
 app.get("/health", (req, res) => {
   res.json({
@@ -15,7 +18,7 @@ app.get("/health", (req, res) => {
 });
 
 app.get("/{*splat}", (req, res) => {
-  res.sendFile(path.join(__dirname, "../public/index.html"));
+  res.sendFile(path.join(publicPath, "index.html"));
 });
 
 const PORT = process.env.PORT || 3000;
