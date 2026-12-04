@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CS2 GOLD | اسکین کانتر</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+background:#0b0b0d;
+color:#fff;
+font-family:Tahoma,Arial,sans-serif;
+}
+header{
+padding:22px 7%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#121212;
+border-bottom:1px solid #6f5425;
+}
+.logo{font-size:25px;font-weight:bold;color:#f0cb78}
+.logo span{color:white}
+button{
+background:linear-gradient(120deg,#f6df9e,#b88a35);
+border:0;
+border-radius:7px;
+padding:13px 22px;
+font-weight:bold;
+cursor:pointer;
+}
+.hero{
+min-height:570px;
+padding:100px 8%;
+display:flex;
+align-items:center;
+background:
+linear-gradient(90deg,#090909 10%,#090909bb 65%,#09090966),
+url('https://images.unsplash.com/photo-1542751371-adc38448a05e?w=1600')
+center/cover;
+}
+.hero-content{max-width:620px}
+.hero h1{font-size:52px;line-height:1.6}
+.hero h1 span{color:#e6bd64}
+.hero p{color:#ccc;line-height:2.2}
+section{padding:65px 8%;text-align:center}
+.cards{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+}
+.card{
+background:#171719;
+border:1px solid #59451f;
+padding:28px 15px;
+border-radius:12px;
+}
+.card h3{color:#e6bd64}
+.support{background:#151515}
+footer{padding:25px;text-align:center;color:#aaa}
+@media(max-width:650px){
+.hero h1{font-size:36px}
+.cards{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">CS2 <span>GOLD</span></div>
+<button onclick="document.getElementById('register').scrollIntoView()">ثبت‌نام</button>
+</header>
+
+<main>
+<div class="hero">
+<div class="hero-content">
+<h1>دنیای اسکین‌های <span>Counter Strike 2</span></h1>
+<p>به جمع طرفداران CS2 بپیوندید، دوستان خود را دعوت کنید و شرایط شرکت در طرح اسکین‌های ویژه را تکمیل کنید.</p>
+<button onclick="document.getElementById('register').scrollIntoView()">شروع کنید</button>
+</div>
+</div>
+
+<section>
+<h2>مراحل شرکت در طرح</h2>
+<div class="cards">
+<div class="card"><h3>01 | ثبت‌نام</h3><p>حساب کاربری بسازید.</p></div>
+<div class="card"><h3>02 | دعوت دوستان</h3><p>سه دوست را دعوت کنید.</p></div>
+<div class="card"><h3>03 | تأیید مدیر</h3><p>دعوت‌ها توسط مدیر بررسی می‌شوند.</p></div>
+</div>
+</section>
+
+<section id="register">
+<h2>ثبت‌نام و ورود</h2>
+<p>بخش ثبت‌نام در مرحله بعد به سرور امن متصل می‌شود.</p>
+</section>
+
+<section class="support">
+<h2>پشتیبانی</h2>
+<p>ارتباط با مدیر در پیام‌رسان بله</p>
+<a href="https://ble.ir/gad_ged" style="color:#e6bd64">@gad_ged</a>
+</section>
+</main>
+<footer>CS2 GOLD © 2026 | پروژه مستقل</footer>
+</body>
+</html>
